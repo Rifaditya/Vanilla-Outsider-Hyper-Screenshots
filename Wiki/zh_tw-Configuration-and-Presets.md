@@ -42,4 +42,4 @@
 
 ---
 
-<p align="center">由 **Dasik (Rifaditya)** 用 ❤️ 研發 | 基於 Dasik Source-on-Request License (DSRL v1.0) 開源授權</p>
+<p align="center">由 **Dasik (Rifaditya)** 用 ❤️ 研發 | 基於 Dasik Source-on-Request License (DSRL v1.0) 源碼可用授權</p>
