@@ -39,4 +39,4 @@ $$H_{\text{target}} = H_{\text{preset}}, \quad W_{\text{target}} = \text{round}(
 
 ---
 
-<p align="center">由 **Dasik (Rifaditya)** 用 ❤️ 研发 | 基于 GNU 通用公共许可证 v3.0 (GPLv3) 开源授权</p>
+<p align="center">由 **Dasik (Rifaditya)** 用 ❤️ 研发 | 基于 Dasik Source-on-Request License (DSRL v1.0) 开源授权</p>

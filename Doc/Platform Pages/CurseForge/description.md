@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://fabricmc.net/"><img src="https://img.shields.io/badge/Fabric-API_Required-blue?style=for-the-badge&logo=fabric" alt="Fabric API Required"></a>
   <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" alt="Language Java"></a>
-  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3"></a>
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
   <a href="https://curseforge.com/minecraft/mc-mods/hyper-screenshots"><img src="https://img.shields.io/badge/Minecraft-1.20.1_to_26.3+-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1 to 26.3+"></a>
 </p>
 
@@ -186,7 +186,7 @@
     </tr>
     <tr>
       <td><strong>License</strong></td>
-      <td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License v3.0 (GPLv3)</a></td>
+      <td><a href="https://rifaditya.github.io/DSRL/license.html">Dasik Source-on-Request License (DSRL v1.0)</a></td>
     </tr>
     <tr>
       <td><strong>Modpack Permission</strong></td>

@@ -28,4 +28,4 @@
 
 ---
 
-<p align="center">Desenvolvido com ❤️ por **Dasik (Rifaditya)** | Licenciado sob GNU GPLv3</p>
+<p align="center">Desenvolvido com ❤️ por **Dasik (Rifaditya)** | Licenciado sob DSRL v1.0</p>

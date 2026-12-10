@@ -30,4 +30,4 @@ Pilih versi Minecraft target Anda di bawah ini untuk membuka Wiki terisolasi khu
 
 ---
 
-<p align="center">Dikembangkan dengan ❤️ oleh **Dasik (Rifaditya)** | Berlisensi di bawah GNU GPLv3</p>
+<p align="center">Dikembangkan dengan ❤️ oleh **Dasik (Rifaditya)** | Berlisensi di bawah DSRL v1.0</p>

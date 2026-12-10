@@ -42,4 +42,4 @@
 
 ---
 
-<p align="center">Développé avec ❤️ par **Dasik (Rifaditya)** | Sous licence GNU GPLv3</p>
+<p align="center">Développé avec ❤️ par **Dasik (Rifaditya)** | Sous licence DSRL v1.0</p>

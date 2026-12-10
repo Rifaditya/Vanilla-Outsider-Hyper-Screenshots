@@ -2,5 +2,5 @@
 
 <p align="center">
   <strong>Vanilla Outsider: Hyper Quality Screenshots</strong> | <em>Vanilla Outsider Collections</em><br>
-  Authored with ❤️ by <strong>Dasik (Rifaditya)</strong> | Licensed under <a href="https://www.gnu.org/licenses/gpl-3.0">GNU General Public License v3.0 (GPLv3)</a>
+  Authored with ❤️ by <strong>Dasik (Rifaditya)</strong> | Licensed under <a href="https://rifaditya.github.io/DSRL/license.html">Dasik Source-on-Request License (DSRL v1.0)</a>
 </p>

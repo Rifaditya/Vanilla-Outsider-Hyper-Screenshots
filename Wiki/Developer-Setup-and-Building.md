@@ -63,6 +63,6 @@ Automated unit tests in `src/test/java/` verify core mathematical and configurat
 ---
 
 ## 5. Architectural Standards
-* **Single-Line GPLv3 License Header**: Every `.java` file begins with `// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3`.
+* **Source Hygiene (DSRL v1.0)**: `.java` files omit per-file line-1 headers; licensing lives in root `LICENSE` and manifests.
 * **Clean 1 File 1 Purpose**: Classes are tightly scoped (~100–250 LOC soft guideline).
 * **Client-Side Safety**: All mixins and GUI code are isolated to `client` and `modmenu` entrypoints.

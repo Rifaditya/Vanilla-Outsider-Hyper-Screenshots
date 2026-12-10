@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://fabricmc.net/"><img src="https://img.shields.io/badge/Fabric-API_Required-blue?style=for-the-badge&logo=fabric" alt="Fabric API Required"></a>
   <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" alt="Language Java"></a>
-  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License GPLv3"></a>
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
   <a href="https://modrinth.com/mod/hyper-screenshots"><img src="https://img.shields.io/badge/Minecraft-1.20.1_to_26.3+-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1 to 26.3+"></a>
 </p>
 
@@ -105,7 +105,7 @@ I create and maintain high-performance, quality-of-life Minecraft mods independe
 | :--- | :--- |
 | **Creator / Developer** | Dasik (Rifaditya) |
 | **Collection** | Vanilla Outsider Collection |
-| **License** | [GNU General Public License v3.0 (GPLv3)](https://www.gnu.org/licenses/gpl-3.0.html) |
+| **License** | [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html) |
 | **Modpack Permission** | 100% Free to include in any public or private modpack without asking. |
 
 **1 Jar 1 Version Policy:** I build **1 dedicated JAR for each Minecraft version** (e.g. MC 1.20.1, MC 1.21.1, MC 1.21.11, MC 26.1.2, MC 26.2, MC 26.3). Please download the exact build that matches your Minecraft installation.

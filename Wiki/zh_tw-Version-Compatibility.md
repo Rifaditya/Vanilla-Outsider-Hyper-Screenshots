@@ -28,4 +28,4 @@
 
 ---
 
-<p align="center">由 **Dasik (Rifaditya)** 用 ❤️ 研發 | 基於 GNU 通用公共許可證 v3.0 (GPLv3) 開源授權</p>
+<p align="center">由 **Dasik (Rifaditya)** 用 ❤️ 研發 | 基於 Dasik Source-on-Request License (DSRL v1.0) 開源授權</p>

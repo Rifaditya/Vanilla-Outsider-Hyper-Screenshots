@@ -28,4 +28,4 @@
 
 ---
 
-<p align="center">開発者: **Dasik (Rifaditya)** (❤️ を込めて) | ライセンス: GNU GPLv3</p>
+<p align="center">開発者: **Dasik (Rifaditya)** (❤️ を込めて) | ライセンス: DSRL v1.0</p>

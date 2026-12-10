@@ -30,4 +30,4 @@ Selecciona tu versión de Minecraft para ingresar a la wiki aislada:
 
 ---
 
-<p align="center">Desarrollado con ❤️ por **Dasik (Rifaditya)** | Licencia GNU GPLv3</p>
+<p align="center">Desarrollado con ❤️ por **Dasik (Rifaditya)** | Licencia DSRL v1.0</p>

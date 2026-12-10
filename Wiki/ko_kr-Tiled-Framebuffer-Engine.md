@@ -39,4 +39,4 @@ $$H_{\text{target}} = H_{\text{preset}}, \quad W_{\text{target}} = \text{round}(
 
 ---
 
-<p align="center">개발자: **Dasik (Rifaditya)** (❤️ 제작) | GNU GPLv3 라이선스 적용</p>
+<p align="center">개발자: **Dasik (Rifaditya)** (❤️ 제작) | DSRL v1.0 라이선스 적용</p>
