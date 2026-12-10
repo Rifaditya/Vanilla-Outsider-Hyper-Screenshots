@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.hyperscreenshots;
 
 import com.google.gson.JsonElement;
@@ -37,7 +36,6 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 class HyperScreenshotsClientContractTest {
 
-    private static final String EXPECTED_LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
     private static final String KOFI_URL = "https://ko-fi.com/dasikigaijin";
 
     @Test
@@ -183,8 +181,8 @@ class HyperScreenshotsClientContractTest {
         for (Path javaFile : javaFiles) {
             String content = Files.readString(javaFile);
             String firstLine = content.lines().findFirst().orElse("");
-            assertEquals(EXPECTED_LICENSE_HEADER, firstLine,
-                    "Missing or malformed GPLv3 header on line 1 of " + javaFile);
+            assertFalse((firstLine).startsWith("// Copyright") || (firstLine).contains("GNU GPLv3"),
+                    "Stale per-file copyright/license header on line 1 of " + javaFile);
             assertFalse(content.contains("ModVersion" + "Guard"),
                     "Dead guard reference found in " + javaFile);
         }

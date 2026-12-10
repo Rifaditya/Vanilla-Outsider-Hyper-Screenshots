@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.hyperscreenshots;
 
 import net.fabricmc.api.ClientModInitializer;

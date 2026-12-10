@@ -12,7 +12,7 @@
         "sources": "https://github.com/Rifaditya/Vanilla-Outsider-Hyper-Screenshots",
         "issues": "https://github.com/Rifaditya/Vanilla-Outsider-Hyper-Screenshots/issues"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/hyper-screenshots/icon.png",
     "environment": "client",
     "entrypoints": {
